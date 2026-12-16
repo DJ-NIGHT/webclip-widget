@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مقتطف الويب</string>
+    <string name="widget_label">مقتطف الويب</string>
+
+    <!-- الشاشة الرئيسية -->
+    <string name="main_title">مقتطف الويب</string>
+    <string name="main_intro">يعرض ودجت على شاشتك الرئيسية جزءاً تختاره من أي صفحة ويب، ويحدّثه تلقائياً.\n\nللإضافة: اضغط مطولاً على مساحة فارغة في الشاشة الرئيسية ← الودجت ← «مقتطف الويب».</string>
+    <string name="main_widgets_title">الودجتات الحالية</string>
+    <string name="main_no_widgets">لا توجد ودجتات بعد.</string>
+    <string name="refresh_now">حدّث الآن</string>
+    <string name="refreshing">جارٍ التحديث…</string>
+    <string name="refreshed">تم التحديث</string>
+
+    <!-- الإعداد -->
+    <string name="cfg_activity_title">إعداد الودجت</string>
+    <string name="cfg_url">رابط الصفحة</string>
+    <string name="cfg_title_hint">عنوان (اختياري)</string>
+    <string name="cfg_pick">اختيار المنطقة من الصفحة</string>
+    <string name="cfg_not_picked">لم يتم اختيار منطقة بعد</string>
+    <string name="cfg_picked">تم اختيار منطقة (%1$d × %2$d)</string>
+    <string name="cfg_interval">التحديث كل</string>
+    <string name="cfg_desktop">عرض نسخة سطح المكتب من الموقع</string>
+    <string name="cfg_wait">انتظار اكتمال الصفحة (بالثواني)</string>
+    <string name="cfg_save">حفظ وإضافة الودجت</string>
+    <string name="cfg_need_url">اكتب رابط الصفحة أولاً</string>
+    <string name="cfg_need_area">اختر المنطقة من الصفحة أولاً</string>
+    <string name="cfg_url_changed">تغيّر الرابط بعد اختيار المنطقة، أعد اختيارها</string>
+
+    <string-array name="interval_labels">
+        <item>15 دقيقة</item>
+        <item>30 دقيقة</item>
+        <item>ساعة</item>
+        <item>3 ساعات</item>
+        <item>6 ساعات</item>
+        <item>12 ساعة</item>
+        <item>24 ساعة</item>
+    </string-array>
+
+    <!-- اختيار المنطقة -->
+    <string name="picker_title">اختيار المنطقة</string>
+    <string name="picker_hint">مرّر الصفحة إلى الجزء المطلوب، ثم اضغط «تعديل المنطقة» لتحريك المستطيل أو تغيير حجمه من زواياه.</string>
+    <string name="mode_to_edit">تعديل المنطقة</string>
+    <string name="mode_to_scroll">تمرير الصفحة</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+
+    <!-- الودجت -->
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="not_configured">الودجت غير مُعدّ</string>
+    <string name="refresh_desc">تحديث</string>
+    <string name="clip_desc">مقتطف من صفحة ويب</string>
+    <string name="status_ok">%1$s • %2$s</string>
+    <string name="status_error">%1$s • ⚠ %2$s</string>
+</resources>

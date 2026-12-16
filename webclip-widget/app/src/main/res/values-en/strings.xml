@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Web Clip</string>
+    <string name="widget_label">Web Clip</string>
+
+    <string name="main_title">Web Clip</string>
+    <string name="main_intro">A home-screen widget that shows a part of any web page you choose and refreshes it automatically.\n\nTo add: long-press an empty spot on the home screen → Widgets → \"Web Clip\".</string>
+    <string name="main_widgets_title">Current widgets</string>
+    <string name="main_no_widgets">No widgets yet.</string>
+    <string name="refresh_now">Refresh now</string>
+    <string name="refreshing">Refreshing…</string>
+    <string name="refreshed">Refreshed</string>
+
+    <string name="cfg_activity_title">Widget setup</string>
+    <string name="cfg_url">Page URL</string>
+    <string name="cfg_title_hint">Title (optional)</string>
+    <string name="cfg_pick">Pick area from page</string>
+    <string name="cfg_not_picked">No area picked yet</string>
+    <string name="cfg_picked">Area picked (%1$d × %2$d)</string>
+    <string name="cfg_interval">Refresh every</string>
+    <string name="cfg_desktop">Request desktop site</string>
+    <string name="cfg_wait">Wait for page to finish (seconds)</string>
+    <string name="cfg_save">Save and add widget</string>
+    <string name="cfg_need_url">Enter the page URL first</string>
+    <string name="cfg_need_area">Pick an area from the page first</string>
+    <string name="cfg_url_changed">The URL changed after picking the area; pick it again</string>
+
+    <string-array name="interval_labels">
+        <item>15 minutes</item>
+        <item>30 minutes</item>
+        <item>1 hour</item>
+        <item>3 hours</item>
+        <item>6 hours</item>
+        <item>12 hours</item>
+        <item>24 hours</item>
+    </string-array>
+
+    <string name="picker_title">Pick area</string>
+    <string name="picker_hint">Scroll the page to the part you want, then tap \"Edit area\" to move the rectangle or resize it from its corners.</string>
+    <string name="mode_to_edit">Edit area</string>
+    <string name="mode_to_scroll">Scroll page</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="loading">Loading…</string>
+    <string name="not_configured">Widget not set up</string>
+    <string name="refresh_desc">Refresh</string>
+    <string name="clip_desc">Clip from a web page</string>
+    <string name="status_ok">%1$s • %2$s</string>
+    <string name="status_error">%1$s • ⚠ %2$s</string>
+</resources>
