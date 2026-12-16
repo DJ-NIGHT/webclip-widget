@@ -10,7 +10,7 @@ android {
     defaultConfig {
         applicationId = "com.webclip.widget"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 32
         versionCode = 1
         versionName = "1.0"
     }
