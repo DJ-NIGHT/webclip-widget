@@ -23,9 +23,10 @@ jobs:
           gradle-version: 8.10.2
 
       - name: Build debug APK
+        working-directory: webclip-widget
         run: gradle assembleDebug --no-daemon
 
       - uses: actions/upload-artifact@v4
         with:
           name: webclip-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: webclip-widget/app/build/outputs/apk/debug/app-debug.apk
